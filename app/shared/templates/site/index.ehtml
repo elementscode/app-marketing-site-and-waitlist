@@ -20,7 +20,7 @@ const NAV = [
     <div class="site-bar row">
       <a class="site-brand row" href="/">
         <Mark />
-        Marketing Site and Waitlist
+        Billfold
       </a>
 
       <nav class="site-nav cluster is-lg" aria-label="Main">
@@ -40,7 +40,7 @@ const NAV = [
       <div class="stack is-sm">
         <a class="site-brand row" href="/">
           <Mark />
-          Marketing Site and Waitlist
+          Billfold
         </a>
         <p class="hint">Invoicing for freelancers and small studios. Opening to the waitlist early next year.</p>
       </div>
@@ -65,7 +65,7 @@ const NAV = [
     </div>
 
     <div class="site-legal cluster">
-      <span>© 2026 Marketing Site and Waitlist</span>
+      <span>© 2026 Billfold</span>
       <span>Made for people who would rather be doing the work.</span>
     </div>
   </footer>

@@ -1,6 +1,6 @@
 import { AuthError, session, db } from "@elements/app";
 
-export const DEMO_ADMIN = { email: "admin@launchkiln.test", password: "launchkiln" };
+export const DEMO_ADMIN = { email: "admin@example.com", password: "demo" };
 
 /** True when the demo seed's admin exists, so its login can be shown. */
 export function hasDemoAdmin(): boolean {

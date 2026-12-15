@@ -10,7 +10,7 @@ import { PostCard, postDate } from "#app/shared/templates/post-card";
 
 <html lang="en" class="page-blog-post" (post: Post, html: string, more: Post[])>
   <head>
-    <title>{post.title}: Marketing Site and Waitlist</title>
+    <title>{post.title}: Billfold</title>
     <meta name="description" content={post.excerpt}>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
@@ -38,7 +38,7 @@ import { PostCard, postDate } from "#app/shared/templates/post-card";
             <aside class="post-cta">
               <Card>
                 <CardContent class="stack">
-                  <h2>We open early next year</h2>
+                  <h2>Billfold opens early next year</h2>
                   <p>Join the waitlist for an early invite and 30% off your first year.</p>
                   <div><Button variant="primary" href="/#join">Join the waitlist</Button></div>
                 </CardContent>

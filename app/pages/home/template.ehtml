@@ -50,7 +50,7 @@ const QUOTES: Quote[] = [
     id: "q3",
     result: "4 hours",
     resultLabel: "of bookkeeping saved each month",
-    text: "Bank transfers used to arrive with no reference and I would spend an evening matching them. The app matches them before I've seen the email.",
+    text: "Bank transfers used to arrive with no reference and I would spend an evening matching them. Billfold matches them before I've seen the email.",
     name: "Priya Patel",
     role: "Studio lead, Juniper Health",
   },
@@ -112,7 +112,7 @@ function peopleLabel(n: number): string {
   private count: { value: number } = { value: total },
 ) oninit={() => listener.on("notify", (t) => count.value = t.total)}>
   <head>
-    <title>Marketing Site and Waitlist: send the invoice, we'll chase it</title>
+    <title>Billfold: send the invoice, we'll chase it</title>
     <meta name="description" content="Invoicing for freelancers and small studios. Send invoices in a minute, let reminders go out on their own, and get paid by card or bank transfer.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
@@ -123,7 +123,7 @@ function peopleLabel(n: number): string {
           <div class="stack is-lg">
             <p class="lk-eyebrow"><span>Private beta</span> Opening early next year</p>
             <h1>Send the invoice. We'll chase it.</h1>
-            <p class="lede">Invoicing for freelancers and small studios. Invoices in a minute, reminders that go out on their own, and payments matched the moment they land.</p>
+            <p class="lede">Billfold is invoicing for freelancers and small studios. Invoices in a minute, reminders that go out on their own, and payments matched the moment they land.</p>
             <Alert e:if={ref} variant="accent" role="none" class="lk-invite"
                    description="A friend invited you. Joining through their link moves them up the list." />
             <JoinBox {ref} {count} />
@@ -135,7 +135,7 @@ function peopleLabel(n: number): string {
         <section id="features" class="lk-section lk-band">
           <div class="page-shell">
             <div class="lk-section-head stack">
-              <h2>The work is the easy part. we handle the rest.</h2>
+              <h2>The work is the easy part. Billfold handles the rest.</h2>
               <p class="lede">We ran a design studio for ten years. These are the three jobs that ate our Fridays.</p>
             </div>
 
@@ -155,7 +155,7 @@ function peopleLabel(n: number): string {
             <div class="lk-feature is-flipped">
               <div class="lk-feature-copy stack">
                 <h3>Reminders that go out on their own</h3>
-                <p>Set a schedule once. We send a polite heads-up before the due date and firmer notes after, from your own email address.</p>
+                <p>Set a schedule once. Billfold sends a polite heads-up before the due date and firmer notes after, from your own email address.</p>
                 <ul class="lk-facts stack is-sm">
                   <li><Check /> Edit every word of every reminder</li>
                   <li><Check /> Late fees added when you choose</li>
@@ -183,7 +183,7 @@ function peopleLabel(n: number): string {
         <section class="lk-section page-shell" aria-labelledby="quotes-title">
           <div class="lk-section-head stack">
             <h2 id="quotes-title">From the private beta</h2>
-            <p class="lede">Forty studios have been sending real invoices on this product since spring.</p>
+            <p class="lede">Forty studios have been sending real invoices with Billfold since spring.</p>
           </div>
 
           <div class="lk-quotes">

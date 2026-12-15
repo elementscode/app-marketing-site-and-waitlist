@@ -3,7 +3,7 @@ import { joinWaitlist } from "#app/shared/services/waitlist";
 import route from "./index";
 
 function request(code: string): any {
-  return { params: { code }, query: {}, headers: { host: "launchkiln.test" } };
+  return { params: { code }, query: {}, headers: { host: "example.com" } };
 }
 
 test("waitlist status page", () => {

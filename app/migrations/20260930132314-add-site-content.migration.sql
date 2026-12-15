@@ -16,7 +16,7 @@ insert into plans (name, priceCents, blurb, features, cta, highlighted, sortOrde
    'Join the waitlist', false, 3);
 
 insert into faqs (question, answer, sortOrder) values
-  ('When does Launchkiln launch?',
+  ('When does Billfold launch?',
    'We open to the waitlist in small batches starting early next year. The higher you are on the list, the sooner you get an invite.', 1),
   ('How do referrals move me up?',
    'Every friend who joins through your link counts as a referral. The list is ordered by referrals first, then by when you joined, so each friend moves you ahead of everyone with fewer.', 2),
@@ -25,6 +25,6 @@ insert into faqs (question, answer, sortOrder) values
   ('Which payment methods can my clients use?',
    'Cards, Apple Pay, Google Pay, and bank transfers in the US, UK, and EU. Payouts land in your bank account in two business days.', 4),
   ('Can I import invoices from another tool?',
-   'Yes. Upload a CSV of clients and past invoices and Launchkiln keeps your numbering where you left off.', 5),
+   'Yes. Upload a CSV of clients and past invoices and Billfold keeps your numbering where you left off.', 5),
   ('Is my data safe?',
    'Payments are handled by a PCI Level 1 processor, and we never store card numbers. Your data is encrypted at rest and in transit.', 6);

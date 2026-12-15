@@ -21,7 +21,7 @@ async function refused(fn: () => unknown | Promise<unknown>): Promise<unknown> {
 
 test("posts", () => {
   test("slugify", () => {
-    equal(slugify("Why we're building Launchkiln!"), "why-were-building-launchkiln");
+    equal(slugify("Why we're building Billfold!"), "why-were-building-billfold");
   });
 
   test("only an admin can save", async () => {

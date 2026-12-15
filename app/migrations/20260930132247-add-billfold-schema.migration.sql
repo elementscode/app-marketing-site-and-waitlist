@@ -1,4 +1,4 @@
--- add launchkiln schema
+-- add billfold schema
 
 -- Auto-update updatedAt on row changes.
 create or replace function touchUpdatedAt()

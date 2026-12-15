@@ -6,8 +6,8 @@ import { PostCard } from "#app/shared/templates/post-card";
 
 <html lang="en" class="page-blog" (posts: Post[])>
   <head>
-    <title>Blog: Marketing Site and Waitlist</title>
-    <meta name="description" content="Notes from our team on invoicing, reminders, and getting paid on time.">
+    <title>Blog: Billfold</title>
+    <meta name="description" content="Notes from the Billfold team on invoicing, reminders, and getting paid on time.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>
@@ -15,7 +15,7 @@ import { PostCard } from "#app/shared/templates/post-card";
       <main class="page-shell">
         <header class="blog-head stack">
           <h1>Notes on getting paid</h1>
-          <p class="lede">What we're learning while we build the product, from the invoices of 400 freelancers and our own ten years of running a studio.</p>
+          <p class="lede">What we're learning while we build Billfold, from the invoices of 400 freelancers and our own ten years of running a studio.</p>
         </header>
 
         <p e:if={posts.length === 0} class="lede">The first post is on its way. Join the waitlist and we'll send it to you.</p>
