@@ -25,7 +25,7 @@ function onSignout() {
   <SidebarProvider class="admin">
     <Sidebar label="Admin">
       <SidebarHeader>
-        <a class="site-brand row admin-brand" href="/"><Mark /> Launchkiln</a>
+        <a class="site-brand row admin-brand" href="/"><Mark /> Marketing Site and Waitlist</a>
       </SidebarHeader>
 
       <SidebarContent>

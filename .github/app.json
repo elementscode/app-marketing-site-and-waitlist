@@ -1,0 +1,86 @@
+{
+  "app": "launchkiln",
+  "slug": "marketing-site-and-waitlist",
+  "name": "Marketing Site and Waitlist",
+  "kind": "marketing site with a waitlist",
+  "lede": "An open source marketing site with a waitlist for a company that is about to launch, with a home page, pricing plans, a blog and a referral waitlist. You customize the marketing site with your AI agent as your business needs change.",
+  "features": [
+    {
+      "title": "Home page",
+      "text": "A visitor reads what the product does, its pricing plans and its questions and answers, then joins the waitlist from the same page."
+    },
+    {
+      "title": "Referral waitlist",
+      "text": "Each person who joins gets a status page with a personal link. Every friend who joins through that link moves the person ahead of everyone with fewer referrals."
+    },
+    {
+      "title": "Live place in line",
+      "text": "The status page shows the person's place and the people ahead and behind. The number changes on the page when a friend joins."
+    },
+    {
+      "title": "Blog",
+      "text": "A visitor reads published posts on a blog page with a cover image for each post."
+    },
+    {
+      "title": "Blog editor",
+      "text": "An admin writes a post in markdown, previews it, uploads a cover image and publishes it."
+    },
+    {
+      "title": "Plans, questions and export",
+      "text": "An admin edits the pricing plans and the questions and answers on the home page, and downloads the waitlist as a CSV file."
+    }
+  ],
+  "shots": [
+    {
+      "key": "home",
+      "label": "Home page",
+      "text": "The home page with the waitlist form, the number of people already in line and a sample invoice."
+    },
+    {
+      "key": "waitlist",
+      "label": "Waitlist admin",
+      "text": "The admin table of signups, with each person's place, referrals, referrer and status page, and a button to export a CSV file."
+    },
+    {
+      "key": "blog",
+      "label": "Blog",
+      "text": "The blog page with the newest post featured and the other posts below it."
+    },
+    {
+      "key": "article",
+      "label": "Blog post",
+      "text": "One blog post with its title, summary, date and cover image."
+    }
+  ],
+  "requests": [
+    "Send each person a confirmation email with their personal referral link when they join the waitlist.",
+    "Add a reward tier, so the first ten referrals unlock early access and the next ten unlock a discount.",
+    "Show a chart of signups per day on the waitlist admin page."
+  ],
+  "parts": [
+    {
+      "title": "Live tables",
+      "text": "The status page shows each person's place and referral count, and the page changes when a friend joins."
+    },
+    {
+      "title": "Channels",
+      "text": "The home page and the status page show the total number of people on the waitlist as it grows."
+    },
+    {
+      "title": "Sign-in and sessions",
+      "text": "An admin signs in to edit the waitlist, the blog posts, the pricing plans and the questions and answers."
+    },
+    {
+      "title": "RPC functions",
+      "text": "The browser calls server functions directly, such as the function that adds an email address to the waitlist."
+    },
+    {
+      "title": "File uploads",
+      "text": "An admin uploads a cover image with a blog post, and the blog serves the image."
+    },
+    {
+      "title": "Migrations",
+      "text": "SQL files define the tables and the sample data, and the build applies each file."
+    }
+  ]
+}

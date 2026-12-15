@@ -40,14 +40,14 @@ function useDemo(form: SigninForm, demo: DemoLogin) {
   private form: SigninForm = { email: "", password: "", error: "" },
 )>
   <head>
-    <title>Sign in: Launchkiln admin</title>
+    <title>Sign in: Marketing Site and Waitlist admin</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>
     <main class="signin">
       <div class="signin-box stack is-lg">
-        <a class="site-brand row" href="/"><Mark /> Launchkiln</a>
+        <a class="site-brand row" href="/"><Mark /> Marketing Site and Waitlist</a>
 
         <Card>
           <CardContent>

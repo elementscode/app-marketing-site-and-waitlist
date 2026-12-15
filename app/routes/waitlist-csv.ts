@@ -37,7 +37,7 @@ export default function waitlistCsv(req: Request, res: Response) {
   let day = new Date().toISOString().slice(0, 10);
 
   res.setHeader("Content-Type", "text/csv; charset=utf-8");
-  res.setHeader("Content-Disposition", `attachment; filename="launchkiln-waitlist-${day}.csv"`);
+  res.setHeader("Content-Disposition", `attachment; filename="waitlist-${day}.csv"`);
   res.setHeader("Cache-Control", "no-store");
   res.end(toCsv(rows));
 }

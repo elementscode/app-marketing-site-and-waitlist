@@ -71,7 +71,7 @@ function places(position: number): { id: string; n: number }[] {
   private share: Share = { copied: false },
 ) oninit={() => listener.on("notify", (t) => count.value = t.total)}>
   <head>
-    <title>Your place on the Launchkiln waitlist</title>
+    <title>Your place on the waitlist</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

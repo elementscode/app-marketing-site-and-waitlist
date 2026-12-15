@@ -126,7 +126,7 @@ function err(form: FaqForm, field: string): string {
   private state: FaqState = { faqs: faqs.map(toForm), added: 0 },
 )>
   <head>
-    <title>FAQ: Launchkiln admin</title>
+    <title>FAQ: Marketing Site and Waitlist admin</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

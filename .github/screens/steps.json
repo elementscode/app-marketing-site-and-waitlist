@@ -1,0 +1,57 @@
+{
+  "base": "http://localhost:4127",
+  "out": "/Users/cmather/elements/projects/demos/_shots/marketing-site-and-waitlist",
+  "debugPort": 9427,
+  "steps": [
+    {
+      "goto": "/"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "shot": "home"
+    },
+    {
+      "goto": "/signin"
+    },
+    {
+      "wait": 800
+    },
+    {
+      "type": "input[name=email]",
+      "text": "admin@launchkiln.test"
+    },
+    {
+      "type": "input[name=password]",
+      "text": "launchkiln"
+    },
+    {
+      "click": "button[type=submit]"
+    },
+    {
+      "wait": 1800
+    },
+    {
+      "shot": "waitlist"
+    },
+    {
+      "goto": "/blog/the-net-30-myth"
+    },
+    {
+      "wait": 3000
+    },
+    {
+      "shot": "article"
+    },
+    {
+      "goto": "/blog"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "shot": "blog"
+    }
+  ]
+}

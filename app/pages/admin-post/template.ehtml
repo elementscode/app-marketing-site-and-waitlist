@@ -97,7 +97,7 @@ function currentCover(post: Post, form: PostInput): string {
   private editor: Editor = { tab: "write", slugTouched: !isNew, saving: false, error: "", errors: {} },
 )>
   <head>
-    <title>{isNew ? "New post" : post.title}: Launchkiln admin</title>
+    <title>{isNew ? "New post" : post.title}: Marketing Site and Waitlist admin</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

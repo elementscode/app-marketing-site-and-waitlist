@@ -175,7 +175,7 @@ function err(form: PlanForm, field: string): string {
   private state: PricingState = { plans: plans.map(toForm), added: 0 },
 )>
   <head>
-    <title>Pricing: Launchkiln admin</title>
+    <title>Pricing: Marketing Site and Waitlist admin</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

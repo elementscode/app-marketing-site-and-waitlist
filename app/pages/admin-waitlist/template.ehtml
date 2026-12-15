@@ -100,7 +100,7 @@ function percent(n: number, of: number): string {
   private cols: DataTableColumn[] = columns(signups),
 )>
   <head>
-    <title>Waitlist: Launchkiln admin</title>
+    <title>Waitlist: Marketing Site and Waitlist admin</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

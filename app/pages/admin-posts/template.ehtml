@@ -15,7 +15,7 @@ function updated(d: Date): string {
 
 <html lang="en" class="page-admin-posts" (posts: Post[])>
   <head>
-    <title>Blog posts: Launchkiln admin</title>
+    <title>Blog posts: Marketing Site and Waitlist admin</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
